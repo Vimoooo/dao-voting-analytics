@@ -1,5 +1,5 @@
 import os
-from web3 import Web3
+from web3 import 
 from collections import defaultdict
 
 RPC_URL = os.getenv("ETH_RPC_URL", "https://ethereum-rpc.publicnode.com")
