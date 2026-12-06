@@ -7,7 +7,7 @@ GOVERNANCE = os.getenv("GOVERNANCE_ADDRESS", "")
 
 w3 = Web3(Web3.HTTPProvider(RPC_URL))
 
-ABI = [
+ = [
     {
         "anonymous": False,
         "inputs": [
