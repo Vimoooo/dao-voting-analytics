@@ -24,7 +24,7 @@ ABI = [
 
 def analyze_votes(contract_address, from_block, to_block):
     contract = w3.eth.contract(
-        address=Web3.to_checksum_address(),
+        address=Web3.to_checksum_address(contract_address),
         abi=ABI
     )
 
